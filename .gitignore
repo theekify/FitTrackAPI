@@ -1,0 +1,17 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+appsettings.Development.json
+
+## Secrets - NEVER commit API keys
+appsettings.Production.json
+
+## IDE
+.idea/
+*.DotSettings.user
