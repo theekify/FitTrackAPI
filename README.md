@@ -106,13 +106,3 @@ FitTrackAPI/
 └── Program.cs
 ```
 
-## Future Improvements
-
-- [ ] Refresh token support
-- [ ] Workout templates / exercise library
-- [ ] Progress charts data endpoint
-- [ ] Push notifications via Firebase
-
-## License
-
-MIT
